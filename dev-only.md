@@ -2,7 +2,22 @@ Roadmap to rMSA2:
 
 [1] Replace RNAfold with PETfold as the default rSS predictor
 
-[2] Output a3m rather than afa format alignment
+[2] Output a3m rather than afa format alignment.
+Some MSAs have insertion residues that could have been matched residues. For example,
+```
+>query
+GGACTTATAGATGGCTAAAATCTGAGTCCA
+>AY547299.1_61_1340_f/311-357
+GTACTTATAGATCGCTA--cgttatttcaattttgaaaATCTGAGTCCT
+```
+instead of 
+```
+>query
+GGACTTATAGATGGCTAAAATCTGAGTCCA
+>AY547299.1_61_1340_f/311-357
+GTACTTATAGATCGCTAcgttatttcaattttgaAAATCTGAGTCCT
+```
+we should fix this at least for the deep alignment, which is sensitive to missing residues if applied to PETfold.
 
 [3] Instead of just a deep MSA, also build a shallow MSA with one ortholog per species.
 May need to edit the blastn and cd-hit-est part so that more species and less species-level redundancy are included.
