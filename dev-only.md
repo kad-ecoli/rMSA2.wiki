@@ -19,7 +19,7 @@ GTACTTATAGATCGCTAcgttatttcaattttgaAAATCTGAGTCCT
 ```
 we should fix this at least for the shallow alignment, which is sensitive to missing residues if applied to PETfold.
 
-[3] Instead of just a deep MSA, also build a shallow MSA with one ortholog per species.
+[3] Instead of just a deep MSA, also build a shallow MSA with one ortholog per species. This requires mapping the query to a species if possible.
 May need to edit the blastn and cd-hit-est part so that more species and less species-level redundancy are included.
 
 
