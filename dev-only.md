@@ -2,7 +2,7 @@ Roadmap to rMSA2:
 
 [1] Replace RNAfold with PETfold as the default rSS predictor
 
-check the issue with  1il2C. why it is so much work for rMSA2 compared to rMSA1.
+check the issue with  1il2C. why it is so much worse by rMSA2 compared to rMSA1.
 
 [2] Output a3m rather than afa format alignment.
 Some MSAs have insertion residues that could have been matched residues. For example,
