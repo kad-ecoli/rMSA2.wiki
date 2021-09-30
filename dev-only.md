@@ -25,6 +25,6 @@ we should fix this at least for the shallow alignment, which is sensitive to mis
 May need to edit the blastn and cd-hit-est part so that more species and less species-level redundancy are included.
 
 
-[4] Update SS prediction in each stage
+[4] Update SS prediction in each stage. In particular, we should at least use the blastn+nhmmer msa rather than single sequence for PETfold.
 
 [5] Build paired MSA for dimer coevolution.
